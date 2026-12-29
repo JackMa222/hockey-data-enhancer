@@ -1,0 +1,11 @@
+# Distribution packages
+dist/
+*.zip
+*.xpi
+
+# Development tools
+node_modules/
+web-ext-artifacts/
+
+# Environment variables
+.env
