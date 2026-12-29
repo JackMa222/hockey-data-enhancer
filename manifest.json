@@ -7,8 +7,26 @@
     "host_permissions": ["<all_urls>"],
     "content_scripts": [
         {
-            "matches": ["*://*.altiusrt.com/matches/*", "https://tms.fih.ch/matches/*", "*://*.altiusrt.com/*matches/*", "*://tms.fih.ch/*matches/*", "*://*.altius.live/matches/*", "*://*.altius.live/*matches/*"],
-            "js": ["content.js"]
+            "matches": [
+                "*://*.altiusrt.com/matches/*",
+                "https://tms.fih.ch/matches/*",
+                "*://*.altiusrt.com/*matches/*",
+                "*://tms.fih.ch/*matches/*",
+                "*://*.altius.live/matches/*",
+                "*://*.altius.live/*matches/*"
+            ],
+            "js": ["content.js"],
+            "run_at": "document_idle"
         }
-    ]
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "hockey-data-enhancer@jm22",
+            "update_url": "https://raw.githubusercontent.com/JackMa222/display_card_reasons/main/updates.json",
+            "data_collection_permissions": {
+                "required": ["none"]
+            }
+        },
+        "gecko_android": {}
+    }
 }
