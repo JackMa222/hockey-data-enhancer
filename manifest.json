@@ -7,7 +7,7 @@
     "host_permissions": ["<all_urls>"],
     "content_scripts": [
         {
-            "matches": ["*://*.altiusrt.com/matches/*", "https://tms.fih.ch/matches/*", "*://*.altiusrt.com/*matches/*", "*://tms.fih.ch/*matches/*"],
+            "matches": ["*://*.altiusrt.com/matches/*", "https://tms.fih.ch/matches/*", "*://*.altiusrt.com/*matches/*", "*://tms.fih.ch/*matches/*", "*://*.altius.live/matches/*", "*://*.altius.live/*matches/*"],
             "js": ["content.js"]
         }
     ]
