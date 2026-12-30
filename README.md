@@ -19,12 +19,15 @@ Altius match pages hosted on the following domains:
 
 ## Supported Browsers
 
-- Google Chrome (Desktop)
-- Mozilla Firefox (Desktop and Android)
+| Browser | Platforms |
+| --- | --- |
+| Google Chrome | Desktop |
+| Mozilla Firefox | Desktop and Android |
+| Safari (via Userscripts) | iOS, iPadOS and macOS |
 
 ## Installation
 
-Download the appropriate extension file from the [latest release](https://github.com/JackMa222/display_card_reasons/releases/latest).
+Download the appropriate extension file from the [latest release](https://github.com/JackMa222/hockey-data-enhancer/releases/latest).
 
 ### Google Chrome
 
@@ -51,11 +54,37 @@ Download the appropriate extension file from the [latest release](https://github
 5. Select the downloaded XPI file.
 6. Confirm the installation.
 
+### Safari (iOS, iPadOS and macOS)
+
+Safari support is provided through the free, open-source Userscripts extension.
+
+1. Install [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) from the App Store.
+2. Open Userscripts and configure its script storage directory.
+3. Enable the Userscripts extension in Safari settings.
+4. Grant Userscripts permission to access the supported websites.
+5. Download `hockey-data-enhancer.user.js` from the latest release.
+6. Save the file into the Userscripts storage directory.
+7. Open the Userscripts extension menu in Safari and ensure the script is enabled.
+
 ## Updates
 
-Firefox extensions receive automatic updates when new versions are released.
+- **Firefox:** Automatic updates are provided through the extension's update manifest.
+- **Chrome:** Download newer versions from GitHub Releases and reload the unpacked extension.
+- **Safari:** Download and replace the existing userscript with the latest version.
 
-Chrome users can manually download and install newer versions from the [Releases](https://github.com/JackMa222/display_card_reasons/releases) page.
+## Development
+
+All browser distributions share the same source code.
+
+To generate the extension ZIP and userscript, run the PowerShell build script from the repository root:
+
+```powershell
+.\build.ps1
+```
+
+Generated distribution files are saved in the `dist/` directory.
+
+Firefox packages must be signed by Mozilla before permanent installation.
 
 ## Privacy
 
@@ -63,7 +92,7 @@ The extension processes existing webpage data locally within the browser. No inf
 
 ## Feedback and Issues
 
-If you encounter any issues or have suggestions for improvements, please submit an [issue on GitHub](https://github.com/JackMa222/display_card_reasons/issues).
+If you encounter any issues or have suggestions for improvements, please submit an [issue on GitHub](https://github.com/JackMa222/hockey-data-enhancer/issues).
 
 ## Disclaimer
 
