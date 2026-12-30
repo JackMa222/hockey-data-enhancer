@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Altiusrt Card Reason Extracter",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "Enhances hockey match pages with card reasons, match clocks, video referrals and detailed match events.",
     "content_scripts": [
         {
@@ -20,7 +20,7 @@
     "browser_specific_settings": {
         "gecko": {
             "id": "hockey-data-enhancer@jm22",
-            "update_url": "https://raw.githubusercontent.com/JackMa222/display_card_reasons/main/updates.json",
+            "update_url": "https://raw.githubusercontent.com/JackMa222/hockey-data-enhancer/main/updates.json",
             "data_collection_permissions": {
                 "required": ["none"]
             }
