@@ -3,8 +3,8 @@
         "hockey-data-enhancer@jm22": {
             "updates": [
                 {
-                    "version": "1.2.0",
-                    "update_url": "https://github.com/JackMa222/hockey-data-enhancer/releases/download/v1.2.0/hockey-data-enhancer.xpi"
+                    "version": "1.2.1",
+                    "update_link": "https://github.com/JackMa222/hockey-data-enhancer/releases/download/v1.2.1/hockey-data-enhancer.xpi"
                 }
             ]
         }
